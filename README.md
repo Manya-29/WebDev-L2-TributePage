@@ -29,10 +29,10 @@ WebDev-L2-TributePage/
 ## Screenshots
 
 ### Desktop View
-![Desktop Screenshot](screenshots/desktop/tribute-page.png)
+![Desktop Screenshot](screenshots/desktop/introduction.png)
 
 ### Mobile View
-![Mobile Screenshot](screenshots/mobile/tribute-page-mobile.png)
+![Mobile Screenshot](screenshots/mobile/introduction.png)
 
 ## Author
 Manya Shayamala
