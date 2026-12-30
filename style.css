@@ -1,0 +1,537 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+:root {
+    --sage: #718875;
+    --dark-green: #263d32;
+    --terracotta: #c4775b;
+    --cream: #f7f4ec;
+    --white: #ffffff;
+    --text: #39463e;
+    --muted: #788078;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+    background: var(--cream);
+    padding: 20px 8%;
+    border-bottom: 1px solid #e7e2d7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-green);
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--terracotta);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 80px 10%;
+    background: #e9eee5;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 650px;
+}
+
+.subtitle {
+    color: var(--terracotta);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 76px);
+    line-height: 1.12;
+    color: var(--dark-green);
+    margin-bottom: 25px;
+}
+
+.hero-content p:not(.subtitle) {
+    max-width: 520px;
+    color: #66746a;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background: var(--terracotta);
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: var(--dark-green);
+    transform: translateY(-3px);
+}
+
+/* Hero Portrait */
+
+.hero-image {
+    flex: 0 0 340px;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 340px;
+    height: 440px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 180px 180px 20px 20px;
+    border: 8px solid white;
+    box-shadow: 15px 15px 0 #c9d6c8;
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+section:not(#home) {
+    padding: 90px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 55px;
+}
+
+.section-label {
+    color: var(--terracotta);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: var(--dark-green);
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* =========================
+   BIOGRAPHY
+========================= */
+
+#about {
+    background: var(--cream);
+}
+
+.biography-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.bio-card {
+    position: relative;
+    background: white;
+    padding: 32px;
+    border-radius: 12px;
+    border-bottom: 4px solid var(--sage);
+    box-shadow: 0 8px 25px rgba(38, 61, 50, 0.05);
+    transition: 0.3s ease;
+}
+
+.bio-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(38, 61, 50, 0.1);
+}
+
+.bio-card .year {
+    color: var(--terracotta);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.bio-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-green);
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.bio-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =========================
+   ACHIEVEMENTS
+========================= */
+
+#achievements {
+    background: #e9eee5;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.achievement-card {
+    background: white;
+    padding: 32px 26px;
+    border-radius: 12px;
+    border: 1px solid #e5e9e1;
+    transition: 0.3s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--sage);
+    box-shadow: 0 12px 28px rgba(38, 61, 50, 0.09);
+}
+
+.achievement-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf1e9;
+    border-radius: 12px;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.achievement-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--dark-green);
+    margin-bottom: 12px;
+}
+
+.achievement-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =========================
+   QUOTES
+========================= */
+
+#quotes {
+    background: var(--dark-green);
+    text-align: center;
+    color: white;
+}
+
+#quotes h2 {
+    color: white;
+}
+
+.quote-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.quote-card {
+    background: #344c3e;
+    padding: 50px 40px;
+    border-radius: 18px;
+    border: 1px solid #526a59;
+}
+
+.quote-mark {
+    display: block;
+    color: #e5a58b;
+    font-family: Georgia, serif;
+    font-size: 80px;
+    height: 60px;
+}
+
+#quote-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    line-height: 1.6;
+    margin: 20px 0;
+    color: #f5f1e8;
+}
+
+.quote-author {
+    color: #e5a58b;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+#quote-button {
+    background: #e5a58b;
+    color: #263d32;
+    border: none;
+    padding: 14px 26px;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#quote-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #1d3026;
+    color: #e7e9e2;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.footer-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.footer-content h3 {
+    font-family: 'Playfair Display', serif;
+    color: #e5a58b;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.footer-content p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-line {
+    width: 60px;
+    height: 2px;
+    background: #e5a58b;
+    margin: 25px auto;
+}
+
+.copyright {
+    margin-bottom: 8px;
+}
+
+.footer-note {
+    color: #aab8aa;
+    font-size: 12px !important;
+}
+
+/* =========================
+   BACK TO TOP
+========================= */
+
+#back-to-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: var(--terracotta);
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+#back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#back-to-top:hover {
+    background: var(--dark-green);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 992px) {
+
+    #home {
+        gap: 35px;
+        padding: 60px 6%;
+    }
+
+    .hero-image {
+        flex-basis: 280px;
+    }
+
+    .hero-image img {
+        height: 360px;
+    }
+
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    #home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 7%;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-content p:not(.subtitle) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        flex: none;
+        width: 230px;
+    }
+
+    .hero-image img {
+        height: 290px;
+    }
+
+    section:not(#home) {
+        padding: 65px 7%;
+    }
+
+    section h2 {
+        font-size: 33px;
+    }
+
+    .biography-content,
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-card {
+        padding: 35px 20px;
+    }
+
+    #quote-text {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-image {
+        width: 200px;
+    }
+
+    .hero-image img {
+        height: 260px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+}
